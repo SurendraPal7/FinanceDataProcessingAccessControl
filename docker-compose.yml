@@ -1,0 +1,56 @@
+version: '3.8'
+
+services:
+  # MongoDB Service
+  mongo:
+    image: mongo:latest
+    container_name: finance-mongodb
+    ports:
+      - "27017:27017"
+    networks:
+      - finance-net
+    volumes:
+      - mongo-data:/data/db
+
+  # Backend Service
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: finance-backend
+    ports:
+      - "5000:5000"
+    environment:
+      - MONGO_URI=mongodb://mongo:27017/finance_db
+      - PORT=5000
+      - NODE_ENV=development
+      - JWT_SECRET=your_jwt_secret_key
+      - JWT_EXPIRES_IN=7d
+      - ADMIN_SEED_EMAIL=admin@finance.com
+      - ADMIN_SEED_PASSWORD=Admin@1234
+    depends_on:
+      - mongo
+    networks:
+      - finance-net
+
+  # Frontend Service
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: finance-frontend
+    ports:
+      - "5173:5173"
+    environment:
+      - VITE_API_URL=http://localhost:5000/api
+    depends_on:
+      - backend
+    networks:
+      - finance-net
+
+networks:
+  finance-net:
+    driver: bridge
+
+volumes:
+  mongo-data:
