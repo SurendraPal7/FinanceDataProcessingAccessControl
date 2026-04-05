@@ -1,0 +1,37 @@
+node : file:///D:/Finance%
+20Data%20Processing%20and%
+20Access%20Control%20Backe
+nd/backend/src/config/db.j
+s:13
+At line:1 char:1
++ node server.js 2>&1 | 
+Out-String | Set-Content 
+error.txt; type error. ...
++ ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (f  
+  ile:///D:/Fina...conf   
+ ig/db.js:13:String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+export default ;connectDB;
+               ^
+
+SyntaxError: Unexpected 
+token ';'
+    at ModuleLoader.module
+Strategy (node:internal/mo
+dules/esm/translators:168:
+18)
+    at callTranslator (nod
+e:internal/modules/esm/loa
+der:279:14)
+    at ModuleLoader.module
+Provider (node:internal/mo
+dules/esm/loader:285:30)
+
+Node.js v20.12.2
+

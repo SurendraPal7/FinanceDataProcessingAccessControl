@@ -1,0 +1,50 @@
+node : file:///D:/Finance%
+20Data%20Processing%20and%
+20Access%20Control%20Backe
+nd/backend/src/controllers
+/dashboard.controller.js:2
+At line:1 char:1
++ node server.js 2>&1 | 
+Out-String | Set-Content 
+error4.txt; type error ...
++ ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (f  
+  ile:///D:/Fina...cont   
+ roller.js:2:String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+import dashboardService 
+from '../services/dashboar
+d.service.js';
+       ^^^^^^^^^^^^^^^^
+SyntaxError: The 
+requested module '../servi
+ces/dashboard.service.js' 
+does not provide an 
+export named 'default'
+    at 
+ModuleJob._instantiate (no
+de:internal/modules/esm/mo
+dule_job:134:21)
+    at async 
+ModuleJob.run (node:intern
+al/modules/esm/module_job:
+217:5)
+    at async 
+ModuleLoader.import (node:
+internal/modules/esm/loade
+r:323:24)
+    at async loadESM (node
+:internal/process/esm_load
+er:28:7)
+    at async 
+handleMainPromise (node:in
+ternal/modules/run_main:11
+3:12)
+
+Node.js v20.12.2
+

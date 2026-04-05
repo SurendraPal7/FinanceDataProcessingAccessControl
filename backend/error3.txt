@@ -1,0 +1,61 @@
+node : file:///D:/Finance%
+20Data%20Processing%20and%
+20Access%20Control%20Backe
+nd/backend/src/routes/user
+s.routes.js:8
+At line:1 char:1
++ node server.js 2>&1 | 
+Out-String | Set-Content 
+error3.txt; type error ...
++ ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (f  
+  ile:///D:/Fina...ers.   
+ routes.js:8:String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+} = require('../controller
+s/users.controller');
+    ^
+
+ReferenceError: require 
+is not defined in ES 
+module scope, you can use 
+import instead
+This file is being 
+treated as an ES module 
+because it has a '.js' 
+file extension and 
+'D:\Finance Data 
+Processing and Access 
+Control Backend\backend\pa
+ckage.json' contains 
+"type": "module". To 
+treat it as a CommonJS 
+script, rename it to use 
+the '.cjs' file extension.
+    at file:///D:/Finance%
+20Data%20Processing%20and%
+20Access%20Control%20Backe
+nd/backend/src/routes/user
+s.routes.js:8:5
+    at ModuleJob.run (node
+:internal/modules/esm/modu
+le_job:222:25)
+    at async 
+ModuleLoader.import (node:
+internal/modules/esm/loade
+r:323:24)
+    at async loadESM (node
+:internal/process/esm_load
+er:28:7)
+    at async 
+handleMainPromise (node:in
+ternal/modules/run_main:11
+3:12)
+
+Node.js v20.12.2
+
