@@ -11,7 +11,11 @@ import { ROLES, TRANSACTION_TYPES, CATEGORIES } from './utils/constants.js';
 import connectDB from './config/db.js';
 
 // Connect to DB
-mongoose.connect(process.env.MONGO_URI);
+const mongoURI = process.env.MONGO_URI
+  ?.replace('${dbuser}', process.env.dbuser)
+  ?.replace('${dbpass}', process.env.dbpass);
+
+mongoose.connect(mongoURI || process.env.MONGO_URI);
 
 const importData = async () => {
   try {
